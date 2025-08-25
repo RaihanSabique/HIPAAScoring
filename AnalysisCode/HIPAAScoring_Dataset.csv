@@ -1,0 +1,391 @@
+App_ID,Label,Annotation,Vulnerability,CVSS_Score,Mitigated,Risk_remaining,HIPAA_Risk_Score
+APP001,HIPAA-Compliant,"SA, ADS, SNC, CAT",Insufficient Authorization,7.3,6.54742268,0.75257732,0.1
+APP001,HIPAA-Compliant,"SA, ADS, SNC, CAT",Inadequate Data Security,9.1,7.94254386,1.15745614,0.13
+APP001,HIPAA-Compliant,"SA, ADS, SNC, CAT",Insecure Network Communication,5.8,4.960526316,0.839473684,0.14
+APP001,HIPAA-Compliant,"SA, ADS, SNC, CAT",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP001,HIPAA-Compliant,"SA, ADS, SNC, CAT",Total,29.2,25.89049286,3.309507144,0.11
+APP002,HIPAA-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,5.418556701,1.881443299,0.26
+APP002,HIPAA-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,6.465789474,2.634210526,0.29
+APP002,HIPAA-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,1.464646465,4.335353535,0.75
+APP002,HIPAA-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP002,HIPAA-Compliant,"IA, IDS, INC, IAT",Total,29.2,18.38899264,10.81100736,0.37
+APP003,HIPAA-Compliant,"IA, IDS, INC, CAT",Insufficient Authorization,7.3,6.020618557,1.279381443,0.18
+APP003,HIPAA-Compliant,"IA, IDS, INC, CAT",Inadequate Data Security,9.1,7.503508772,1.596491228,0.18
+APP003,HIPAA-Compliant,"IA, IDS, INC, CAT",Insecure Network Communication,5.8,4.037974684,1.762025316,0.3
+APP003,HIPAA-Compliant,"IA, IDS, INC, CAT",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP003,HIPAA-Compliant,"IA, IDS, INC, CAT",Total,29.2,24.00210201,5.197897988,0.18
+APP006,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,6.020618557,1.279381443,0.18
+APP006,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,7.343859649,1.756140351,0.19
+APP006,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,2.636363636,3.163636364,0.55
+APP006,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,0.0,7.0,1.0
+APP006,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Total,29.2,16.00084184,13.19915816,0.45
+APP007,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,5.268041237,2.031958763,0.28
+APP007,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,5.127777778,3.972222222,0.44
+APP007,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,3.222222222,2.577777778,0.44
+APP007,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP007,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Total,29.2,18.65804124,10.54195876,0.36
+APP008,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,5.418556701,1.881443299,0.26
+APP008,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,5.877821012,3.222178988,0.35
+APP008,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,3.815789474,1.984210526,0.34
+APP008,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP008,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Total,29.2,20.15216719,9.047832814,0.31
+APP009,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,2.077235772,5.222764228,0.72
+APP009,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,2.553870968,6.546129032,0.72
+APP009,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,0.0,5.8,1.0
+APP009,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,0.0,7.0,1.0
+APP009,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Total,29.2,4.63110674,24.56889326,0.84
+APP011,HIPAA-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,6.020618557,1.279381443,0.18
+APP011,HIPAA-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,7.343859649,1.756140351,0.19
+APP011,HIPAA-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,0.568627451,5.231372549,0.9
+APP011,HIPAA-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP011,HIPAA-Compliant,"IA, IDS, INC, IAT",Total,29.2,18.97310566,10.22689434,0.35
+APP012,HIPAA-Compliant,"SA, ADS, SNC, CAT",Insufficient Authorization,7.3,6.54742268,0.75257732,0.1
+APP012,HIPAA-Compliant,"SA, ADS, SNC, CAT",Inadequate Data Security,9.1,7.94254386,1.15745614,0.13
+APP012,HIPAA-Compliant,"SA, ADS, SNC, CAT",Insecure Network Communication,5.8,4.960526316,0.839473684,0.14
+APP012,HIPAA-Compliant,"SA, ADS, SNC, CAT",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP012,HIPAA-Compliant,"SA, ADS, SNC, CAT",Total,29.2,25.89049286,3.309507144,0.11
+APP013,HIPAA-Compliant,"SA, ADS, SNC, CAT",Insufficient Authorization,7.3,6.54742268,0.75257732,0.1
+APP013,HIPAA-Compliant,"SA, ADS, SNC, CAT",Inadequate Data Security,9.1,7.862719298,1.237280702,0.14
+APP013,HIPAA-Compliant,"SA, ADS, SNC, CAT",Insecure Network Communication,5.8,4.960526316,0.839473684,0.14
+APP013,HIPAA-Compliant,"SA, ADS, SNC, CAT",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP013,HIPAA-Compliant,"SA, ADS, SNC, CAT",Total,29.2,25.81066829,3.389331706,0.12
+APP014,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,1.18699187,6.11300813,0.84
+APP014,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,1.774213836,7.325786164,0.81
+APP014,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,0.0,5.8,1.0
+APP014,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,0.0,7.0,1.0
+APP014,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Total,29.2,2.961205706,26.23879429,0.9
+APP015,HIPAA-Compliant,"IA, ADS, SNC, CAT",Insufficient Authorization,7.3,6.171134021,1.128865979,0.15
+APP015,HIPAA-Compliant,"IA, ADS, SNC, CAT",Inadequate Data Security,9.1,7.742982456,1.357017544,0.15
+APP015,HIPAA-Compliant,"IA, ADS, SNC, CAT",Insecure Network Communication,5.8,3.808080808,1.991919192,0.34
+APP015,HIPAA-Compliant,"IA, ADS, SNC, CAT",Inconsistent Audit Trail,7.0,0.0,7.0,1.0
+APP015,HIPAA-Compliant,"IA, ADS, SNC, CAT",Total,29.2,17.72219728,11.47780272,0.39
+APP016,HIPAA-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,5.418556701,1.881443299,0.26
+APP016,HIPAA-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,6.053813559,3.046186441,0.33
+APP016,HIPAA-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,0.828571429,4.971428571,0.86
+APP016,HIPAA-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP016,HIPAA-Compliant,"IA, IDS, INC, IAT",Total,29.2,17.34094169,11.85905831,0.41
+APP017,HIPAA-Compliant,"SA, ADS, SNC, CAT",Insufficient Authorization,7.3,6.171134021,1.128865979,0.15
+APP017,HIPAA-Compliant,"SA, ADS, SNC, CAT",Inadequate Data Security,9.1,7.742982456,1.357017544,0.15
+APP017,HIPAA-Compliant,"SA, ADS, SNC, CAT",Insecure Network Communication,5.8,4.551898734,1.248101266,0.22
+APP017,HIPAA-Compliant,"SA, ADS, SNC, CAT",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP017,HIPAA-Compliant,"SA, ADS, SNC, CAT",Total,29.2,24.90601521,4.293984789,0.15
+APP018,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,0.0,7.3,1.0
+APP018,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,0.0,9.1,1.0
+APP018,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,0.0,5.8,1.0
+APP018,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP018,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Total,29.2,5.04,24.16,0.83
+APP019,HIPAA-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,5.268041237,2.031958763,0.28
+APP019,HIPAA-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,6.864912281,2.235087719,0.25
+APP019,HIPAA-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,3.222222222,2.577777778,0.44
+APP019,HIPAA-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP019,HIPAA-Compliant,"IA, IDS, INC, IAT",Total,29.2,20.39517574,8.80482426,0.3
+APP020,HIPAA-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,5.268041237,2.031958763,0.28
+APP020,HIPAA-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,6.015254237,3.084745763,0.34
+APP020,HIPAA-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,2.558823529,3.241176471,0.56
+APP020,HIPAA-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP020,HIPAA-Compliant,"IA, IDS, INC, IAT",Total,29.2,18.882119,10.317881,0.35
+APP021,HIPAA-Compliant,"IA, IDS, SNC, CAT",Insufficient Authorization,7.3,6.171134021,1.128865979,0.15
+APP021,HIPAA-Compliant,"IA, IDS, SNC, CAT",Inadequate Data Security,9.1,7.742982456,1.357017544,0.15
+APP021,HIPAA-Compliant,"IA, IDS, SNC, CAT",Insecure Network Communication,5.8,3.808080808,1.991919192,0.34
+APP021,HIPAA-Compliant,"IA, IDS, SNC, CAT",Inconsistent Audit Trail,7.0,0.0,7.0,1.0
+APP021,HIPAA-Compliant,"IA, IDS, SNC, CAT",Total,29.2,17.72219728,11.47780272,0.39
+APP022,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,4.289690722,3.010309278,0.41
+APP022,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,4.48,4.62,0.51
+APP022,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,2.636363636,3.163636364,0.55
+APP022,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP022,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Total,29.2,16.44605436,12.75394564,0.44
+DOTNET001,HIPAA-Compliant,"SA, ADS, SNC, IAT",Insufficient Authorization,7.3,6.209195402,1.090804598,0.15
+DOTNET001,HIPAA-Compliant,"SA, ADS, SNC, IAT",Inadequate Data Security,9.1,7.844827586,1.255172414,0.14
+DOTNET001,HIPAA-Compliant,"SA, ADS, SNC, IAT",Insecure Network Communication,5.8,5.553191489,0.246808511,0.04
+DOTNET001,HIPAA-Compliant,"SA, ADS, SNC, IAT",Inconsistent Audit Trail,7.0,0.0,7.0,1.0
+DOTNET001,HIPAA-Compliant,"SA, ADS, SNC, IAT",Total,29.2,19.60721448,9.592785522,0.33
+JAVA001,HIPAA-Non-Compliant,"SA, IDS, INC, IAT",Insufficient Authorization,7.3,6.593548387,0.706451613,0.1
+JAVA001,HIPAA-Non-Compliant,"SA, IDS, INC, IAT",Inadequate Data Security,9.1,2.963761468,6.136238532,0.67
+JAVA001,HIPAA-Non-Compliant,"SA, IDS, INC, IAT",Insecure Network Communication,5.8,0.263636364,5.536363636,0.95
+JAVA001,HIPAA-Non-Compliant,"SA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,0.0,7.0,1.0
+JAVA001,HIPAA-Non-Compliant,"SA, IDS, INC, IAT",Total,29.2,9.820946219,19.37905378,0.66
+JS001,HIPAA-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,5.168613139,2.131386861,0.29
+JS001,HIPAA-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,6.514772727,2.585227273,0.28
+JS001,HIPAA-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,3.222222222,2.577777778,0.44
+JS001,HIPAA-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,4.95620438,2.04379562,0.29
+JS001,HIPAA-Compliant,"IA, IDS, INC, IAT",Total,29.2,19.86181247,9.338187532,0.32
+LARAVEL001,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,6.513846154,0.786153846,0.11
+LARAVEL001,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,9.1,0.0,0.0
+LARAVEL001,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,1.45,4.35,0.75
+LARAVEL001,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,0.0,7.0,1.0
+LARAVEL001,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Total,29.2,17.06384615,12.13615385,0.42
+PYTHON001,HIPAA-Compliant,"SA, ADS, SNC, CAT",Insufficient Authorization,7.3,6.176923077,1.123076923,0.15
+PYTHON001,HIPAA-Compliant,"SA, ADS, SNC, CAT",Inadequate Data Security,9.1,7.768292683,1.331707317,0.15
+PYTHON001,HIPAA-Compliant,"SA, ADS, SNC, CAT",Insecure Network Communication,5.8,4.35,1.45,0.25
+PYTHON001,HIPAA-Compliant,"SA, ADS, SNC, CAT",Inconsistent Audit Trail,7.0,5.923076923,1.076923077,0.15
+PYTHON001,HIPAA-Compliant,"SA, ADS, SNC, CAT",Total,29.2,24.21829268,4.981707317,0.17
+RUBY001,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,4.258333333,3.041666667,0.42
+RUBY001,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,3.64,5.46,0.6
+RUBY001,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,4.35,1.45,0.25
+RUBY001,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,4.083333333,2.916666667,0.42
+RUBY001,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Total,29.2,16.33166667,12.86833333,0.44
+APP023,HIPAA-Non-Compliant,"IA, IDS, SNC, IAT",Insufficient Authorization,7.3,4.26,3.04,0.416438356
+APP023,HIPAA-Non-Compliant,"IA, IDS, SNC, IAT",Inadequate Data Security,9.1,5.38,3.72,0.408791209
+APP023,HIPAA-Non-Compliant,"IA, IDS, SNC, IAT",Insecure Network Communication,5.8,4.96,0.84,0.144827586
+APP023,HIPAA-Non-Compliant,"IA, IDS, SNC, IAT",Inconsistent Audit Trail,7.0,0.0,7.0,1.0
+APP023,HIPAA-Non-Compliant,"IA, IDS, SNC, IAT",Total,29.2,14.6,14.6,0.5
+APP024,HIPAA-Compliant,"SA, ADS, SNC, CAT",Insufficient Authorization,7.3,5.56,1.74,0.238356164
+APP024,HIPAA-Compliant,"SA, ADS, SNC, CAT",Inadequate Data Security,9.1,6.64,2.46,0.27032967
+APP024,HIPAA-Compliant,"SA, ADS, SNC, CAT",Insecure Network Communication,5.8,5.34,0.46,0.079310345
+APP024,HIPAA-Compliant,"SA, ADS, SNC, CAT",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP024,HIPAA-Compliant,"SA, ADS, SNC, CAT",Total,29.2,23.98,5.22,0.178767123
+APP025,HIPAA-Compliant,"SA, ADS, SNC, CAT",Insufficient Authorization,7.3,6.0,1.3,0.178082192
+APP025,HIPAA-Compliant,"SA, ADS, SNC, CAT",Inadequate Data Security,9.1,7.34,1.76,0.193406593
+APP025,HIPAA-Compliant,"SA, ADS, SNC, CAT",Insecure Network Communication,5.8,4.96,0.84,0.144827586
+APP025,HIPAA-Compliant,"SA, ADS, SNC, CAT",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP025,HIPAA-Compliant,"SA, ADS, SNC, CAT",Total,29.2,24.74,4.46,0.152739726
+APP026,HIPAA-Compliant,"SA, ADS, INC, CAT",Insufficient Authorization,7.3,6.02,1.28,0.175342466
+APP026,HIPAA-Compliant,"SA, ADS, INC, CAT",Inadequate Data Security,9.1,7.51,1.59,0.174725275
+APP026,HIPAA-Compliant,"SA, ADS, INC, CAT",Insecure Network Communication,5.8,4.04,1.76,0.303448276
+APP026,HIPAA-Compliant,"SA, ADS, INC, CAT",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP026,HIPAA-Compliant,"SA, ADS, INC, CAT",Total,29.2,24.01,5.19,0.177739726
+APP027,HIPAA-Compliant,"SA, IDS, SNC, CAT",Insufficient Authorization,7.3,5.27,2.03,0.278082192
+APP027,HIPAA-Compliant,"SA, IDS, SNC, CAT",Inadequate Data Security,9.1,6.47,2.63,0.289010989
+APP027,HIPAA-Compliant,"SA, IDS, SNC, CAT",Insecure Network Communication,5.8,5.11,0.69,0.118965517
+APP027,HIPAA-Compliant,"SA, IDS, SNC, CAT",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP027,HIPAA-Compliant,"SA, IDS, SNC, CAT",Total,29.2,21.89,7.31,0.250342466
+APP028,HIPAA-Compliant,"SA, ADS, SNC, CAT",Insufficient Authorization,7.3,5.13,2.17,0.297260274
+APP028,HIPAA-Compliant,"SA, ADS, SNC, CAT",Inadequate Data Security,9.1,6.18,2.92,0.320879121
+APP028,HIPAA-Compliant,"SA, ADS, SNC, CAT",Insecure Network Communication,5.8,5.34,0.46,0.079310345
+APP028,HIPAA-Compliant,"SA, ADS, SNC, CAT",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP028,HIPAA-Compliant,"SA, ADS, SNC, CAT",Total,29.2,21.69,7.51,0.257191781
+APP029,HIPAA-Compliant,"SA, ADS, INC, CAT",Insufficient Authorization,7.3,6.0,1.3,0.178082192
+APP029,HIPAA-Compliant,"SA, ADS, INC, CAT",Inadequate Data Security,9.1,7.39,1.71,0.187912088
+APP029,HIPAA-Compliant,"SA, ADS, INC, CAT",Insecure Network Communication,5.8,3.22,2.58,0.444827586
+APP029,HIPAA-Compliant,"SA, ADS, INC, CAT",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP029,HIPAA-Compliant,"SA, ADS, INC, CAT",Total,29.2,21.65,7.55,0.258561644
+APP031,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insufficient Authorization,7.3,5.13,2.17,0.297260274
+APP031,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inadequate Data Security,9.1,6.6,2.5,0.274725275
+APP031,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insecure Network Communication,5.8,5.34,0.46,0.079310345
+APP031,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP031,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Total,29.2,22.11,7.09,0.242808219
+APP032,HIPAA-Non-Compliant,"IA, IDS, SNC, CAT",Insufficient Authorization,7.3,4.69,2.61,0.357534247
+APP032,HIPAA-Non-Compliant,"IA, IDS, SNC, CAT",Inadequate Data Security,9.1,5.63,3.47,0.381318681
+APP032,HIPAA-Non-Compliant,"IA, IDS, SNC, CAT",Insecure Network Communication,5.8,4.96,0.84,0.144827586
+APP032,HIPAA-Non-Compliant,"IA, IDS, SNC, CAT",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP032,HIPAA-Non-Compliant,"IA, IDS, SNC, CAT",Total,29.2,21.72,7.48,0.256164384
+APP033,HIPAA-Non-Compliant,"IA, IDS, INC, CAT",Insufficient Authorization,7.3,5.27,2.03,0.278082192
+APP033,HIPAA-Non-Compliant,"IA, IDS, INC, CAT",Inadequate Data Security,9.1,6.62,2.48,0.272527473
+APP033,HIPAA-Non-Compliant,"IA, IDS, INC, CAT",Insecure Network Communication,5.8,3.22,2.58,0.444827586
+APP033,HIPAA-Non-Compliant,"IA, IDS, INC, CAT",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP033,HIPAA-Non-Compliant,"IA, IDS, INC, CAT",Total,29.2,20.15,9.05,0.309931507
+APP035,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insufficient Authorization,7.3,6.02,1.28,0.175342466
+APP035,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inadequate Data Security,9.1,7.36,1.74,0.191208791
+APP035,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insecure Network Communication,5.8,4.96,0.84,0.144827586
+APP035,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP035,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Total,29.2,23.38,5.82,0.199315068
+APP036,HIPAA-Non-Compliant,"SA, IDS, INC, CAT",Insufficient Authorization,7.3,6.02,1.28,0.175342466
+APP036,HIPAA-Non-Compliant,"SA, IDS, INC, CAT",Inadequate Data Security,9.1,7.32,1.78,0.195604396
+APP036,HIPAA-Non-Compliant,"SA, IDS, INC, CAT",Insecure Network Communication,5.8,2.27,3.53,0.60862069
+APP036,HIPAA-Non-Compliant,"SA, IDS, INC, CAT",Inconsistent Audit Trail,7.0,0.0,7.0,1.0
+APP036,HIPAA-Non-Compliant,"SA, IDS, INC, CAT",Total,29.2,15.61,13.59,0.465410959
+APP038,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insufficient Authorization,7.3,7.3,0.0,0.0
+APP038,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inadequate Data Security,9.1,8.56,0.54,0.059340659
+APP038,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insecure Network Communication,5.8,4.66,1.14,0.196551724
+APP038,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP038,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Total,29.2,26.96,2.24,0.076712329
+APP039,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insufficient Authorization,7.3,6.43,0.87,0.119178082
+APP039,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inadequate Data Security,9.1,7.58,1.52,0.167032967
+APP039,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insecure Network Communication,5.8,3.82,1.98,0.34137931
+APP039,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP039,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Total,29.2,24.27,4.93,0.168835616
+APP040,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Insufficient Authorization,7.3,5.13,2.17,0.297260274
+APP040,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Inadequate Data Security,9.1,6.26,2.84,0.312087912
+APP040,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Insecure Network Communication,5.8,3.82,1.98,0.34137931
+APP040,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP040,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Total,29.2,20.25,8.95,0.306506849
+APP041,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insufficient Authorization,7.3,6.02,1.28,0.175342466
+APP041,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inadequate Data Security,9.1,7.32,1.78,0.195604396
+APP041,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insecure Network Communication,5.8,1.71,4.09,0.705172414
+APP041,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP041,HIPAA-Compliant,"SA, ADS, INC, CAT ",Total,29.2,20.09,9.11,0.311986301
+APP042,HIPAA-Compliant,"IA, ADS, SNC, CAT ",Insufficient Authorization,7.3,4.26,3.04,0.416438356
+APP042,HIPAA-Compliant,"IA, ADS, SNC, CAT ",Inadequate Data Security,9.1,5.38,3.72,0.408791209
+APP042,HIPAA-Compliant,"IA, ADS, SNC, CAT ",Insecure Network Communication,5.8,4.96,0.84,0.144827586
+APP042,HIPAA-Compliant,"IA, ADS, SNC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP042,HIPAA-Compliant,"IA, ADS, SNC, CAT ",Total,29.2,19.64,9.56,0.32739726
+APP043,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insufficient Authorization,7.3,5.13,2.17,0.297260274
+APP043,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inadequate Data Security,9.1,6.29,2.81,0.308791209
+APP043,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insecure Network Communication,5.8,1.71,4.09,0.705172414
+APP043,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP043,HIPAA-Compliant,"SA, ADS, INC, CAT ",Total,29.2,18.17,11.03,0.377739726
+APP044,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insufficient Authorization,7.3,5.27,2.03,0.278082192
+APP044,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inadequate Data Security,9.1,6.15,2.95,0.324175824
+APP044,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insecure Network Communication,5.8,1.42,4.38,0.755172414
+APP044,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP044,HIPAA-Compliant,"SA, ADS, INC, CAT ",Total,29.2,17.88,11.32,0.387671233
+APP045,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,2.08,5.22,0.715068493
+APP045,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,3.21,5.89,0.647252747
+APP045,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,2.56,3.24,0.55862069
+APP045,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,0.0,7.0,1.0
+APP045,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Total,29.2,7.85,21.35,0.731164384
+APP046,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insufficient Authorization,7.3,4.26,3.04,0.416438356
+APP046,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inadequate Data Security,9.1,5.28,3.82,0.41978022
+APP046,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insecure Network Communication,5.8,2.34,3.46,0.596551724
+APP046,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP046,HIPAA-Compliant,"SA, ADS, INC, CAT ",Total,29.2,18.32,10.88,0.37260274
+APP047,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insufficient Authorization,7.3,6.02,1.28,0.175342466
+APP047,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inadequate Data Security,9.1,7.32,1.78,0.195604396
+APP047,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insecure Network Communication,5.8,2.12,3.68,0.634482759
+APP047,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP047,HIPAA-Compliant,"SA, ADS, INC, CAT ",Total,29.2,21.9,7.3,0.25
+APP048,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insufficient Authorization,7.3,5.13,2.17,0.297260274
+APP048,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inadequate Data Security,9.1,6.6,2.5,0.274725275
+APP048,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insecure Network Communication,5.8,3.82,1.98,0.34137931
+APP048,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP048,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Total,29.2,20.59,8.61,0.294863014
+APP049,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insufficient Authorization,7.3,5.13,2.17,0.297260274
+APP049,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inadequate Data Security,9.1,6.64,2.46,0.27032967
+APP049,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insecure Network Communication,5.8,4.96,0.84,0.144827586
+APP049,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP049,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Total,29.2,21.77,7.43,0.254452055
+APP050,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insufficient Authorization,7.3,6.0,1.3,0.178082192
+APP050,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inadequate Data Security,9.1,7.27,1.83,0.201098901
+APP050,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insecure Network Communication,5.8,3.22,2.58,0.444827586
+APP050,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP050,HIPAA-Compliant,"SA, ADS, INC, CAT ",Total,29.2,21.53,7.67,0.262671233
+APP052,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insufficient Authorization,7.3,6.0,1.3,0.178082192
+APP052,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inadequate Data Security,9.1,7.34,1.76,0.193406593
+APP052,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insecure Network Communication,5.8,2.56,3.24,0.55862069
+APP052,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP052,HIPAA-Compliant,"SA, ADS, INC, CAT ",Total,29.2,20.94,8.26,0.282876712
+APP053,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insufficient Authorization,7.3,6.0,1.3,0.178082192
+APP053,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inadequate Data Security,9.1,7.29,1.81,0.198901099
+APP053,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insecure Network Communication,5.8,4.96,0.84,0.144827586
+APP053,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP053,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Total,29.2,24.69,4.51,0.154452055
+APP054,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,5.13,2.17,0.297260274
+APP054,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,6.36,2.74,0.301098901
+APP054,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,2.34,3.46,0.596551724
+APP054,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,0.0,7.0,1.0
+APP054,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Total,29.2,13.83,15.37,0.526369863
+APP055,HIPAA-Non-Compliant,"IA, IDS, INC, CAT",Insufficient Authorization,7.3,5.27,2.03,0.278082192
+APP055,HIPAA-Non-Compliant,"IA, IDS, INC, CAT",Inadequate Data Security,9.1,6.45,2.65,0.291208791
+APP055,HIPAA-Non-Compliant,"IA, IDS, INC, CAT",Insecure Network Communication,5.8,4.1,1.7,0.293103448
+APP055,HIPAA-Non-Compliant,"IA, IDS, INC, CAT",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP055,HIPAA-Non-Compliant,"IA, IDS, INC, CAT",Total,29.2,22.26,6.94,0.237671233
+APP056,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insufficient Authorization,7.3,3.76,3.54,0.484931507
+APP056,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inadequate Data Security,9.1,4.55,4.55,0.5
+APP056,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Insecure Network Communication,5.8,2.12,3.68,0.634482759
+APP056,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP056,HIPAA-Non-Compliant,"IA, IDS, INC, IAT",Total,29.2,15.47,13.73,0.470205479
+APP057,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insufficient Authorization,7.3,6.0,1.3,0.178082192
+APP057,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inadequate Data Security,9.1,7.17,1.93,0.212087912
+APP057,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insecure Network Communication,5.8,4.96,0.84,0.144827586
+APP057,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP057,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Total,29.2,23.17,6.03,0.206506849
+APP058,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insufficient Authorization,7.3,6.02,1.28,0.175342466
+APP058,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inadequate Data Security,9.1,7.22,1.88,0.206593407
+APP058,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insecure Network Communication,5.8,2.21,3.59,0.618965517
+APP058,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP058,HIPAA-Compliant,"SA, ADS, INC, CAT ",Total,29.2,20.49,8.71,0.298287671
+APP059,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insufficient Authorization,7.3,6.77,0.53,0.07260274
+APP059,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inadequate Data Security,9.1,8.44,0.66,0.072527473
+APP059,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insecure Network Communication,5.8,3.81,1.99,0.343103448
+APP059,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP059,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Total,29.2,24.06,5.14,0.176027397
+APP060,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insufficient Authorization,7.3,4.26,3.04,0.416438356
+APP060,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inadequate Data Security,9.1,6.36,2.74,0.301098901
+APP060,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insecure Network Communication,5.8,3.22,2.58,0.444827586
+APP060,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP060,HIPAA-Compliant,"SA, ADS, INC, CAT ",Total,29.2,18.88,10.32,0.353424658
+APP061,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insufficient Authorization,7.3,5.13,2.17,0.297260274
+APP061,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inadequate Data Security,9.1,6.46,2.64,0.29010989
+APP061,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insecure Network Communication,5.8,4.96,0.84,0.144827586
+APP061,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP061,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Total,29.2,21.59,7.61,0.260616438
+APP063,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Insufficient Authorization,7.3,4.26,3.04,0.416438356
+APP063,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Inadequate Data Security,9.1,5.44,3.66,0.402197802
+APP063,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Insecure Network Communication,5.8,4.2,1.6,0.275862069
+APP063,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP063,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Total,29.2,18.94,10.26,0.351369863
+APP064,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Insufficient Authorization,7.3,4.26,3.04,0.416438356
+APP064,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Inadequate Data Security,9.1,5.39,3.71,0.407692308
+APP064,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Insecure Network Communication,5.8,4.2,1.6,0.275862069
+APP064,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP064,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Total,29.2,18.89,10.31,0.353082192
+APP065,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Insufficient Authorization,7.3,4.26,3.04,0.416438356
+APP065,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Inadequate Data Security,9.1,5.62,3.48,0.382417582
+APP065,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Insecure Network Communication,5.8,3.22,2.58,0.444827586
+APP065,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP065,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Total,29.2,18.14,11.06,0.378767123
+APP066,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Insufficient Authorization,7.3,5.13,2.17,0.297260274
+APP066,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Inadequate Data Security,9.1,5.86,3.24,0.356043956
+APP066,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Insecure Network Communication,5.8,1.42,4.38,0.755172414
+APP066,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP066,HIPAA-Non-Compliant,"IA, IDS, INC, CAT ",Total,29.2,17.45,11.75,0.40239726
+APP067,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insufficient Authorization,7.3,6.87,0.43,0.05890411
+APP067,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inadequate Data Security,9.1,8.65,0.45,0.049450549
+APP067,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insecure Network Communication,5.8,4.2,1.6,0.275862069
+APP067,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP067,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Total,29.2,24.76,4.44,0.152054795
+APP068,HIPAA-Non-Compliant,"IA, IDS, SNC, IAT ",Insufficient Authorization,7.3,4.52,2.78,0.380821918
+APP068,HIPAA-Non-Compliant,"IA, IDS, SNC, IAT ",Inadequate Data Security,9.1,5.54,3.56,0.391208791
+APP068,HIPAA-Non-Compliant,"IA, IDS, SNC, IAT ",Insecure Network Communication,5.8,4.96,0.84,0.144827586
+APP068,HIPAA-Non-Compliant,"IA, IDS, SNC, IAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP068,HIPAA-Non-Compliant,"IA, IDS, SNC, IAT ",Total,29.2,20.06,9.14,0.313013699
+APP069,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Insufficient Authorization,7.3,4.52,2.78,0.380821918
+APP069,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Inadequate Data Security,9.1,5.58,3.52,0.386813187
+APP069,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Insecure Network Communication,5.8,3.67,2.13,0.367241379
+APP069,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP069,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Total,29.2,18.81,10.39,0.355821918
+APP070,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insufficient Authorization,7.3,5.27,2.03,0.278082192
+APP070,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inadequate Data Security,9.1,6.49,2.61,0.286813187
+APP070,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insecure Network Communication,5.8,1.66,4.14,0.713793103
+APP070,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP070,HIPAA-Compliant,"SA, ADS, INC, CAT ",Total,29.2,18.46,10.74,0.367808219
+APP071,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Insufficient Authorization,7.3,3.86,3.44,0.471232877
+APP071,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Inadequate Data Security,9.1,5.82,3.28,0.36043956
+APP071,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Insecure Network Communication,5.8,3.74,2.06,0.355172414
+APP071,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Inconsistent Audit Trail,7.0,0.0,7.0,1.0
+APP071,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Total,29.2,13.42,15.78,0.540410959
+APP072,HIPAA-Non-Compliant,"IA, IDS, SNC, IAT ",Insufficient Authorization,7.3,5.27,2.03,0.278082192
+APP072,HIPAA-Non-Compliant,"IA, IDS, SNC, IAT ",Inadequate Data Security,9.1,6.42,2.68,0.294505495
+APP072,HIPAA-Non-Compliant,"IA, IDS, SNC, IAT ",Insecure Network Communication,5.8,4.96,0.84,0.144827586
+APP072,HIPAA-Non-Compliant,"IA, IDS, SNC, IAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP072,HIPAA-Non-Compliant,"IA, IDS, SNC, IAT ",Total,29.2,21.69,7.51,0.257191781
+APP073,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Insufficient Authorization,7.3,0.0,7.3,1.0
+APP073,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Inadequate Data Security,9.1,0.0,9.1,1.0
+APP073,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Insecure Network Communication,5.8,0.0,5.8,1.0
+APP073,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Inconsistent Audit Trail,7.0,0.0,7.0,1.0
+APP073,HIPAA-Non-Compliant,"IA, IDS, INC, IAT ",Total,29.2,0.0,29.2,1.0
+APP075,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insufficient Authorization,7.3,6.02,1.28,0.175342466
+APP075,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inadequate Data Security,9.1,7.36,1.74,0.191208791
+APP075,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insecure Network Communication,5.8,4.04,1.76,0.303448276
+APP075,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP075,HIPAA-Compliant,"SA, ADS, INC, CAT ",Total,29.2,22.46,6.74,0.230821918
+APP076,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insufficient Authorization,7.3,6.87,0.43,0.05890411
+APP076,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inadequate Data Security,9.1,8.26,0.84,0.092307692
+APP076,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insecure Network Communication,5.8,3.22,2.58,0.444827586
+APP076,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP076,HIPAA-Compliant,"SA, ADS, INC, CAT ",Total,29.2,23.39,5.81,0.198972603
+APP077,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insufficient Authorization,7.3,6.87,0.43,0.05890411
+APP077,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inadequate Data Security,9.1,8.3,0.8,0.087912088
+APP077,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insecure Network Communication,5.8,5.14,0.66,0.113793103
+APP077,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP077,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Total,29.2,26.75,2.45,0.08390411
+APP078,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insufficient Authorization,7.3,6.0,1.3,0.178082192
+APP078,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inadequate Data Security,9.1,7.39,1.71,0.187912088
+APP078,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insecure Network Communication,5.8,5.34,0.46,0.079310345
+APP078,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP078,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Total,29.2,23.77,5.43,0.185958904
+APP079,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insufficient Authorization,7.3,5.13,2.17,0.297260274
+APP079,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inadequate Data Security,9.1,6.31,2.79,0.306593407
+APP079,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insecure Network Communication,5.8,3.22,2.58,0.444827586
+APP079,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP079,HIPAA-Compliant,"SA, ADS, INC, CAT ",Total,29.2,19.7,9.5,0.325342466
+APP080,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insufficient Authorization,7.3,5.13,2.17,0.297260274
+APP080,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inadequate Data Security,9.1,6.39,2.71,0.297802198
+APP080,HIPAA-Compliant,"SA, ADS, INC, CAT ",Insecure Network Communication,5.8,2.94,2.86,0.493103448
+APP080,HIPAA-Compliant,"SA, ADS, INC, CAT ",Inconsistent Audit Trail,7.0,5.04,1.96,0.28
+APP080,HIPAA-Compliant,"SA, ADS, INC, CAT ",Total,29.2,19.5,9.7,0.332191781
+APP081,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insufficient Authorization,7.3,6.0,1.3,0.178082192
+APP081,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inadequate Data Security,9.1,7.58,1.52,0.167032967
+APP081,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Insecure Network Communication,5.8,5.34,0.46,0.079310345
+APP081,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Inconsistent Audit Trail,7.0,6.44,0.56,0.08
+APP081,HIPAA-Compliant,"SA, ADS, SNC, CAT ",Total,29.2,25.36,3.84,0.131506849

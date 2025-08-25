@@ -1,0 +1,147 @@
+- id: dotnet_security_encrypt_decrypt
+  description: >-
+    "This application uses .NET cryptography."
+  type: RegexAnd
+  pattern:
+    - Aes\.Create\(
+    - new AesManaged\(
+    - new AesCryptoServiceProvide\(
+    - RSA.Create\(
+    - SHA256.Create\(
+    - new RijndaelManaged\(
+    - new DESCryptoServiceProvider\(
+    - new TripleDESCryptoServiceProvider\(
+  severity: 1
+  vulnerability_impacts:
+    - vulnerability_id: inadequate_data_security
+      severity: "optimal"
+      relative_impacts:
+        - subrule_id: bounty_castle_crypto_for_security
+          factor: "negligible"
+        - subrule_id: sodium_crypto_lib
+          factor: "negligible"
+        - subrule_id: asp_core_data_protection
+          factor: "negligible"
+        - subrule_id: plc_crypto_for_security
+          factor: "negligible"
+        - subrule_id: secure_string_to_protect_sensitive_info
+          factor: "negligible"
+
+- id: bounty_castle_crypto_for_security
+  description: >-
+    "This application uses Bouncy Castle cryptographic library."
+  type: RegexAnd
+  pattern:
+    - new PaddedBufferedBlockCipher\(
+  severity: 1
+  vulnerability_impacts:
+    - vulnerability_id: inadequate_data_security
+      severity: "moderate"
+      relative_impacts:
+        - subrule_id: dotnet_security_encrypt_decrypt
+          factor: "moderate"
+        - subrule_id: sodium_crypto_lib
+          factor: "negligible"
+        - subrule_id: asp_core_data_protection
+          factor: "negligible"
+        - subrule_id: plc_crypto_for_security
+          factor: "negligible"
+        - subrule_id: secure_string_to_protect_sensitive_info
+          factor: "negligible"
+
+- id: sodium_crypto_lib
+  description: >-
+    "This application uses the libsodium cryptographic library."
+  type: RegexAnd
+  pattern:
+    - SecretBox\.Create\(
+    - SecretBox\.Open\(
+  severity: 0
+  vulnerability_impacts:
+    - vulnerability_id: inadequate_data_security
+      severity: "moderate"
+      relative_impacts:
+        - subrule_id: dotnet_security_encrypt_decrypt
+          factor: "moderate"
+        - subrule_id: bounty_castle_crypto_for_security
+          factor: "negligible"
+        - subrule_id: asp_core_data_protection
+          factor: "negligible"
+        - subrule_id: plc_crypto_for_security
+          factor: "negligible"
+        - subrule_id: secure_string_to_protect_sensitive_info
+          factor: "negligible"
+
+- id: asp_core_data_protection
+  description: >-
+    "This application uses ASP.NET Core Data Protection API for secure data encryption and storage."
+  type: RegexAnd
+  pattern:
+    - DataProtectionProvider\.Create\(
+    - \.CreateProtector\(
+    - \.Protect\(
+  severity: 0
+  vulnerability_impacts:
+    - vulnerability_id: inadequate_data_security
+      severity: "minor"
+      relative_impacts:
+        - subrule_id: dotnet_security_encrypt_decrypt
+          factor: "moderate"
+        - subrule_id: bounty_castle_crypto_for_security
+          factor: "negligible"
+        - subrule_id: sodium_crypto_lib
+          factor: "negligible"
+        - subrule_id: plc_crypto_for_security
+          factor: "negligible"
+        - subrule_id: secure_string_to_protect_sensitive_info
+          factor: "negligible"
+
+- id: plc_crypto_for_security
+  description: >-
+    "This application uses WinRTCrypto for encryption and decryption, which may have security risks if misconfigured."
+  type: RegexAnd
+  pattern:
+    - WinRTCrypto\.CryptographicEngine\.Encrypt\(
+    - \.CryptographicEngine
+    - CryptographicEngine\.Encrypt\(
+    - WinRTCrypto\.CryptographicEngine\.Decrypt\(
+    - CryptographicEngine\.Decrypt\(
+  severity: 2
+  vulnerability_impacts:
+    - vulnerability_id: inadequate_data_security
+      severity: "strong"
+      relative_impacts:
+        - subrule_id: dotnet_security_encrypt_decrypt
+          factor: "moderate"
+        - subrule_id: bounty_castle_crypto_for_security
+          factor: "negligible"
+        - subrule_id: sodium_crypto_lib
+          factor: "negligible"
+        - subrule_id: asp_core_data_protection
+          factor: "negligible"
+        - subrule_id: secure_string_to_protect_sensitive_info
+          factor: "negligible"
+
+- id: secure_string_to_protect_sensitive_info
+  description: >-
+    "This application uses SecureString to secure sensitive information."
+  type: RegexAnd
+  pattern:
+    - new SecureString\(
+    - \.SecureStringToGlobalAllocUnicode\(
+    - \.PtrToStringUni\(
+  severity: 1
+  vulnerability_impacts:
+    - vulnerability_id: inadequate_data_security
+      severity: "moderate"
+      relative_impacts:
+        - subrule_id: dotnet_security_encrypt_decrypt
+          factor: "moderate"
+        - subrule_id: bounty_castle_crypto_for_security
+          factor: "negligible"
+        - subrule_id: sodium_crypto_lib
+          factor: "negligible"
+        - subrule_id: asp_core_data_protection
+          factor: "negligible"
+        - subrule_id: plc_crypto_for_security
+          factor: "negligible"
